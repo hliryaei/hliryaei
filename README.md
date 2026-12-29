@@ -4,7 +4,7 @@
 
 I am developing my skills in network engineering, systems administration and cybersecurity, with a background in computer science and object-oriented programming. This portfolio brings together personal technical projects and selected university coursework.
 
-## Featured project — Cybersecurity & networks
+## Featured projects — Cybersecurity, networks & infrastructure
 
 ### [AI Security Analyzer](https://github.com/hliryaei/ai-security-analyzer-demo)
 
@@ -20,12 +20,22 @@ An interactive dashboard for exploring web and network security assessments.
 
 The public demo uses synthetic data and does not perform live scans or AI calls. The original backend is maintained separately.
 
+### [Windows Server Infrastructure Labs](https://github.com/hliryaei/windows-server-labs)
+
+Two connected hands-on university labs: a Windows Server 2025 domain with two Active Directory controllers, extended with DNS/DHCP, Group Policy, local access management and a custom AD attribute.
+
+- VirtualBox lab architecture, AD DNS and PowerShell remote administration
+- Replication and DNS troubleshooting, DHCP testing, Group Policy and permission checks
+- Captured lab evidence, documented limitations and reusable PowerShell examples
+
+**Stack:** Windows Server 2025 · AD DS · DNS · DHCP · GPO · PowerShell · VirtualBox
+
 ## Technical focus
 
 | Area | Study and practice |
 | --- | --- |
 | Networking & telecommunications | TCP/IP, IPv4/IPv6, DNS, VLANs, network fundamentals |
-| Systems administration | Linux, SSH, virtualization, Windows Server, Active Directory and DNS |
+| Systems administration | Linux, SSH, virtualization, Windows Server, Active Directory, DNS, DHCP, Group Policy and PowerShell |
 | Cybersecurity | Web and network security fundamentals, HTTP security headers, risk assessment |
 | Software engineering | Python, Java, Git, REST APIs, object-oriented design and data structures |
 
