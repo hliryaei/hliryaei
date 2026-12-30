@@ -1,60 +1,86 @@
-# Hossein Liryaei
+<div align="center">
 
-**Engineering student · Networks & Telecommunications (STRI)**
+<h1>Hossein Liryaei</h1>
+<p><strong>Networks & Telecommunications Engineering Student</strong></p>
+<p>UPSSITECH · STRI · Toulouse, France</p>
+<p><code>Network Engineering</code> &nbsp; <code>Systems Administration</code> &nbsp; <code>Cybersecurity</code></p>
 
-I am developing my skills in network engineering, systems administration and cybersecurity, with a background in computer science and object-oriented programming. This portfolio brings together personal technical projects and selected university coursework.
+<p>
+  <a href="https://www.linkedin.com/in/hossein-liryaei/"><strong>LinkedIn</strong></a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/hliryaei?tab=repositories"><strong>Repositories</strong></a>
+  &nbsp; | &nbsp;
+  <a href="https://hliryaei.github.io/ai-security-analyzer-demo/"><strong>Interactive Demo</strong></a>
+</p>
 
-## Featured projects — Cybersecurity, networks & infrastructure
+</div>
+
+---
+
+## About me
+
+I'm an engineering student specializing in networks and telecommunications (STRI), with a background in computer science. I enjoy building, configuring and troubleshooting systems, understanding how networks operate, and exploring security through practical projects.
+
+## Selected projects
 
 ### [AI Security Analyzer](https://github.com/hliryaei/ai-security-analyzer-demo)
 
-An interactive dashboard for exploring web and network security assessments.
+**Personal project · Web & network security**
 
-- DNS and WHOIS information, HTTP security headers and limited TCP port-check results
-- Technology fingerprinting, heuristic risk scoring and OWASP mapping
-- Structured technical reporting, with optional AI-assisted analysis in the original backend
+An interactive dashboard for exploring security assessment results: DNS and WHOIS information, HTTP security headers, technology fingerprinting, risk scoring and OWASP mapping.
 
-**Stack:** Python · FastAPI · HTML · CSS · JavaScript · JSON
+`Python` `FastAPI` `JavaScript` `HTML/CSS` `OWASP`
 
-[**Launch the public demo**](https://hliryaei.github.io/ai-security-analyzer-demo/) · [Demo source and documentation](https://github.com/hliryaei/ai-security-analyzer-demo)
+[Launch demo](https://hliryaei.github.io/ai-security-analyzer-demo/) · [Source & documentation](https://github.com/hliryaei/ai-security-analyzer-demo)
 
-The public demo uses synthetic data and does not perform live scans or AI calls. The original backend is maintained separately.
+The public demo uses synthetic data; it does not perform live scans or AI calls.
+
+### [Linux System Administration Labs](https://github.com/hliryaei/linux-system-administration)
+
+**University labs · Linux, virtualization & network services**
+
+Five connected labs covering VPN and SSH, KVM/QEMU, Open vSwitch, Incus containers, Bash, web services, PAM, logging and systemd. Includes architecture diagrams, configuration examples, troubleshooting and tested mock-based shell examples.
+
+`Debian` `Bash` `KVM` `Incus` `Open vSwitch` `systemd` `SSH`
+
+[Explore the five labs](https://github.com/hliryaei/linux-system-administration) · [Scripts](https://github.com/hliryaei/linux-system-administration/tree/main/scripts) · [Troubleshooting](https://github.com/hliryaei/linux-system-administration/blob/main/troubleshooting.md)
 
 ### [Windows Server Infrastructure Labs](https://github.com/hliryaei/windows-server-labs)
 
-Two connected hands-on university labs: a Windows Server 2025 domain with two Active Directory controllers, extended with DNS/DHCP, Group Policy, local access management and a custom AD attribute.
+**University labs · Enterprise systems & identity management**
 
-- VirtualBox lab architecture, AD DNS and PowerShell remote administration
-- Replication and DNS troubleshooting, DHCP testing, Group Policy and permission checks
-- Captured lab evidence, documented limitations and reusable PowerShell examples
+A two-stage Windows Server 2025 infrastructure with two Active Directory domain controllers, DNS/DHCP, Group Policy, local access management and a custom AD schema attribute. Includes real lab evidence and replication troubleshooting.
 
-**Stack:** Windows Server 2025 · AD DS · DNS · DHCP · GPO · PowerShell · VirtualBox
+`Windows Server` `Active Directory` `DNS/DHCP` `GPO` `PowerShell` `VirtualBox`
 
-## Technical focus
+[Explore the two labs](https://github.com/hliryaei/windows-server-labs) · [PowerShell examples](https://github.com/hliryaei/windows-server-labs/tree/main/powershell)
 
-| Area | Study and practice |
-| --- | --- |
-| Networking & telecommunications | TCP/IP, IPv4/IPv6, DNS, VLANs, network fundamentals |
-| Systems administration | Linux, SSH, virtualization, Windows Server, Active Directory, DNS, DHCP, Group Policy and PowerShell |
-| Cybersecurity | Web and network security fundamentals, HTTP security headers, risk assessment |
-| Software engineering | Python, Java, Git, REST APIs, object-oriented design and data structures |
+---
 
-These are areas of ongoing study and practice, not professional certifications. This profile links to the projects currently published on GitHub.
+## Technical skills
 
-## Academic software projects
+| Area | Technologies and concepts |
+| :--- | :--- |
+| **Networking** | TCP/IP, IPv4/IPv6, subnetting, VLANs, routing, DNS, DHCP, VPN, Open vSwitch |
+| **Linux & virtualization** | Debian, Ubuntu, Bash, SSH, KVM/QEMU, Incus, VirtualBox, systemd |
+| **Windows & identity** | Windows Server, AD DS, Group Policy, DNS/DHCP, PowerShell |
+| **Security fundamentals** | Web security, OWASP, access control, SSH key authentication, PAM, system logs |
+| **Programming & tools** | Python, Java, Git, FastAPI, REST APIs, JSON, object-oriented design |
+
+These are skills developed through academic and personal projects, not professional certifications.
+
+## Additional coursework
 
 | Repository | Main concepts |
-| --- | --- |
-| [ILU2-POO-TP2](https://github.com/hliryaei/ILU2-POO-TP2) | Java console application, boundaries, controllers and domain entities |
+| :--- | :--- |
+| [ILU2-POO-TP2](https://github.com/hliryaei/ILU2-POO-TP2) | Object-oriented Java application, domain entities, controllers and boundaries |
 | [MillesBornes](https://github.com/hliryaei/MillesBornes) | Java collections, generics, iteration and functional checks |
 | [ILU2-POO-TP1](https://github.com/hliryaei/ILU2-POO-TP1) | Domain modelling, marketplace operations and exceptions |
 | [PierreSabre](https://github.com/hliryaei/PierreSabre) | Inheritance, specialization and object collaboration |
 | [LesGaulois](https://github.com/hliryaei/LesGaulois) | Encapsulation, enums and introductory object modelling |
 
-The ILU2 repositories are forks of university-provided exercises. The coursework repositories are learning artifacts, not production applications.
+The ILU2 repositories are forks of university-provided exercises. The lab repositories document practical academic work and its limitations; they are not production deployments.
 
 ---
 
-**FR** — Étudiant ingénieur en réseaux et télécommunications (STRI), intéressé par l'administration des systèmes, la cybersécurité et le développement logiciel. Ce portfolio présente mes projets personnels et mes travaux universitaires.
-
-[All repositories](https://github.com/hliryaei?tab=repositories)
+**FR** — Étudiant ingénieur à l'UPSSITECH, spécialité STRI (Systèmes de Télécommunications et Réseaux Informatiques). Ce portfolio regroupe mes projets personnels et mes travaux pratiques en réseaux, administration des systèmes et sécurité informatique.
